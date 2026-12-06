@@ -4,7 +4,7 @@ import { DarkThemeToggle } from "flowbite-react";
 export function MyNavbar() {
   return (
     <Navbar fluid rounded>
-      <NavbarBrand href="http://localhost:5173/">
+      <NavbarBrand href="https://jolly-glacier-02429211e.5.azurestaticapps.net/">
         <img
           src="/321Logo.png"
           className="mr-3 h-6 sm:h-9"
