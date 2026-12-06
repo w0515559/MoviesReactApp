@@ -1,4 +1,5 @@
 import { Navbar, NavbarBrand } from "flowbite-react";
+import { DarkThemeToggle } from "flowbite-react";
 
 export function MyNavbar() {
   return (
@@ -10,6 +11,7 @@ export function MyNavbar() {
           alt="321Movies Logo"
         />
       </NavbarBrand>
+      <DarkThemeToggle />
     </Navbar>
   );
 }

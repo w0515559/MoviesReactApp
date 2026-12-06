@@ -27,7 +27,7 @@ export default function MovieCard({ movie }: MovieCardProps) {
             </p>
             <Link
               to={`/Movie/${movie.id}`}
-              className="text-blue-600 hover:underline pl-15"
+              className="text-primary-600 hover:underline pl-15"
             >
               View details
             </Link>

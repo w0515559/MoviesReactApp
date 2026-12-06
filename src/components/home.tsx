@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import type { Movie } from "../types";
-import { Link } from "react-router";
 import MovieCard from "./moviecard";
+import { Spinner } from "flowbite-react";
 
 export default function Home() {
   const [movies, setMovies] = useState<Movie[] | null>(null);
@@ -16,7 +16,8 @@ export default function Home() {
 
   if (!movies)
     return (
-      <div className="text-4xl pt-10 pb-10 bg-center">
+      <div className="flex row-auto justify-self-center gap-5 text-4xl pt-10 pb-10 bg-center">
+        <Spinner color="info" aria-label="Purple spinner" />
         <p>Loading... API is probably sleeping</p>
       </div>
     );

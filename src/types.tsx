@@ -24,17 +24,6 @@ export interface User {
   name: string;
 }
 
-export interface Review {
-  id: number;
-  movieId: number;
-  description: string;
-  rating: number;
-  isPublished: boolean;
-  createdBy: string;
-  createdDate: string;
-  user: User;
-}
-
 export interface Movie {
   id: number;
   genreId: number;
