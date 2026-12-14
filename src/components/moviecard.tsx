@@ -27,16 +27,18 @@ export default function MovieCard({ movie }: MovieCardProps) {
             <h5 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
               {movie.title}
             </h5>
-            <p className="text-gray-700 dark:text-gray-400">{movie.synopsis}</p>
-            <div className="flex row-auto space-x-2">
+            <p className="text-gray-700 dark:text-gray-400 line-clamp-6">
+              {movie.synopsis}
+            </p>
+            <div className="flex w-full items-center justify-between gap-4">
               <p className="text-sm text-gray-500">
                 {movie.genre?.title} · {movie.audienceRating?.title} ·{" "}
                 {formatRuntime(movie.runtime)}
               </p>
 
-              <div className="text-sm text-gray-500">
+              <div className="flex text-sm text-gray-500 pr-2">
                 {avg == null ? (
-                  "No ratings yet"
+                  "No Ratings"
                 ) : (
                   <Rating>
                     <RatingStar filled={avg >= 1} />

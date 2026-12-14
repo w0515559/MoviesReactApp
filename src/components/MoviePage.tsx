@@ -2,7 +2,7 @@ import { useParams } from "react-router";
 import { useState, useEffect } from "react";
 import type { Movie } from "../types";
 import { Spinner } from "flowbite-react";
-import ReviewCard from "./ReviewCard";
+import DetailCard from "./DetailCard";
 
 export default function MovieDetails() {
   // movie id from React Router
@@ -27,25 +27,8 @@ export default function MovieDetails() {
     );
 
   return (
-    <div className="flex flex-col gap-4 p-4">
-      <h1 className="text-2xl">{movie.title}</h1>
-
-      {/* I use a code formatter in VS Code and sometimes it does some odd things */}
-      <p>
-        MovieID: {movie.id} Rating: {movie.audienceRating.title} Genre:{" "}
-        {movie.genre.title}
-      </p>
-
-      <p>{movie.synopsis}</p>
-
-      <h3 className="text-xl font-bold">Reviews</h3>
-      {movie.reviews?.length ? (
-        movie.reviews
-          .filter((r) => r.isPublished)
-          .map((r) => <ReviewCard key={r.id} review={r} />)
-      ) : (
-        <p>No reviews yet.</p>
-      )}
-    </div>
+    <>
+      <DetailCard movie={movie}></DetailCard>
+    </>
   );
 }

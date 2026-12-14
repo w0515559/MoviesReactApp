@@ -23,7 +23,7 @@ export default function Home() {
     );
   else
     return (
-      <div className="flex flex-col gap-4 p-4">
+      <div className="grid grid-cols-[repeat(auto-fit,min(100%,32rem))] justify-center gap-4 p-4">
         {movies.map((movie) => (
           <MovieCard key={movie.id} movie={movie} />
         ))}
