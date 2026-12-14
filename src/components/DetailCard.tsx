@@ -71,7 +71,7 @@ export default function DetailCard({ movie }: DetailCardProps) {
               role="region"
               aria-label="Movie reviews"
               tabIndex={0}
-              className="grid grid-flow-col auto-cols-[85%] gap-4 overflow-x-auto py-2 sm:auto-cols-[calc((100%-1rem)/2)] lg:auto-cols-[calc((100%-2rem)/3)]"
+              className="reviews-scroll grid min-w-0 grid-flow-col auto-cols-[85%] gap-4 overflow-x-auto px-0.5 py-2 sm:auto-cols-[calc((100%-1rem)/2)] lg:auto-cols-[calc((100%-2rem)/3)]"
             >
               {publishedReviews.map((r) => (
                 <ReviewCard key={r.id} review={r} />
